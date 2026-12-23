@@ -2,5 +2,4 @@
 __pycache__/
 *.pyc
 .env
-instance/
 personal_data.json
